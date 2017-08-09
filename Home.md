@@ -4,6 +4,8 @@
 
 2) Search on Gene Name, Subsystem name, term size, cancer frequency appearance, and other precomuted attributes.
 
+3) Need to be able to change visual mapping ala Cytoscape.
+
 
 
 Other:
