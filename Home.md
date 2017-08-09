@@ -6,6 +6,8 @@
 
 3) Need to be able to change visual mapping ala Cytoscape.
 
+4) suppress edges in popout and the lay out again
+
 
 
 Other:
