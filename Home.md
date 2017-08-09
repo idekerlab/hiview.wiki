@@ -6,9 +6,11 @@
 
 3) Need to be able to change visual mapping ala Cytoscape.
 
-4) Suppress edges in popout and the lay out again
+4) Suppress edges in popout and the lay out again.
 
-5) Google map style of label zooming
+5) Google map style of label zooming.
+
+6) Consider pruning display to contain top ~500 edges by weight
 
 
 
