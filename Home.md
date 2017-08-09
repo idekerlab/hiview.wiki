@@ -1,12 +1,14 @@
 # HiView requirement list
 
-1) Handle at least 30K nodes, 600K edges
+1)3 Handle at least 30K nodes, 600K edges. Open question regarding showing full hierarchy all at once.
 
 2) Search on Gene Name, Subsystem name, term size, cancer frequency appearance, and other precomuted attributes.
 
 3) Need to be able to change visual mapping ala Cytoscape.
 
-4) suppress edges in popout and the lay out again
+4) Suppress edges in popout and the lay out again
+
+5) Google map style of label zooming
 
 
 
