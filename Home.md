@@ -12,6 +12,10 @@
 
 6) Consider pruning display to contain top ~500 edges by weight
 
+7) Consider laying out and styling top level network in Cytoscape ... may imply that ontology layout occur in Cytoscape.
+
+
+
 
 
 Other:
