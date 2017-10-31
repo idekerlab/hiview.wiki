@@ -1,3 +1,17 @@
+# HiView: Universal browser for hierarchical data
+
+## Introduction
+
+## Features
+* Visualizing large data sets - the application can visualize large network data in various ways 
+* Pluggable renderer - Renderer can be replaced with other type of visualization engines, such ad deck.gl
+* Expandable - Can add new features by adding new components
+
+## TODO 
+
+-----
+(Sections below are not organized yet)
+
 # HiView requirement list
 
 1)3 Handle at least 30K nodes, 600K edges. Open question regarding showing full hierarchy all at once.
