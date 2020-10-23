@@ -1,17 +1,24 @@
 # HiView 2.7 User Guide
 
-## Introduction
+[Introduction](#intro)  
+[Why using HiView](#why)  
+[How to use HiView](#use)  
+[How to prepare your data for HiView](#prepare)  
+[References](#ref)  
+
+## Introduction <a name="intro">
 
 The HiView is an interactive web-based visualization tool of hierarchical models.
  
  Hierarchical models provide an effective abstraction of data in many scientific fields. In systems biology, such models are based on grouping biological entities (e.g. genes, proteins, cells, species) into _systems_ at multiple scales. The main feature of hierarchical models is the nesting of systems, i.e. a small system can be seen as a subcomponent of one or more large systems.
 
-## Why using HiView
+## Why using HiView <a name="why">
+
 Hierarchical models often contain pleiotropic systems, i.e. a system can be a child of multiple parent systems. As a result, models take the form of directed acyclic graphs (DAGs), making it challenging to clearly visualize models with traditional formats like dendrograms. HiView allows the user to interactively zoom across many scales in the model, from an expansive view of the entire hierarchy to more focused views of particular systems; HiView also includes convenient searching functions, which makes it easier to locate any entity of interest in the model.  
 
 HiView is tightly integrated with the research and tools in network biology. In HiView, each system can be coupled with network data to show the interactions between members of the system. HiView also provides APIs to [Cytoscape](https://cytoscape.org/), [NDEx](https://www.ndexbio.org), [GeneCards](https://www.genecards.org/), and [Enrichr](https://maayanlab.cloud/Enrichr/), making it easy to query and expand the information of genes and systems of interest.  
 
-## How to use HiView
+## How to use HiView <a name="use">
 
 The HiView interface includes the following components: 
 1. [Model view](#modelview) 
@@ -30,7 +37,7 @@ In the model view, HiView uses a circle packing view from D3.js to represent the
 > Note: here we use "genes" as a general term referring to all terminal entities (i.e. those do not have further substructures) in a model; since the design of HiView was mainly motivated by visualizing hierarchical models of genes, and there are functionalities developed specifically for genes (such as APIs for NDEx-iQuery, GeneCards, and Enrichr). Nonetheless, HiView does not require the terminal entities to be genes. 
 
 The model can be browsed with intuitive mouse operations:  
-Double-click on a circle: expand a system and display all the subsystems and genes in the next level. Also, it will load a network (when available) in the [Data View](#dataview) supporting the interactions within the system.
+* Double-click on a circle: expand a system and display all the subsystems and genes in the next level. Also, it will load a network (when available) in the [Data View](#dataview) supporting the interactions within the system.
     - Double-click on a gene will display the information of the gene, such as aliases, gene IDs, and associated GO terms.
 * Hold and drag: move the viewport
 * Scroll the mouse: zoom in and out for the viewport
@@ -46,27 +53,27 @@ At the bottom part of the data view (the "Subsystem Detail" tab), the user can s
 
 ### Search panel <a name="search">
 
-Search panel can be used to search and locate genes or systems in the model. There are three options of search:
+The search panel can be used to search and locate genes or systems in the model. There are three options of search:
 - exact match (for genes): searching "MYH1" will only return results of "MYH1"
-- predix match (for genes): searching "MYH1" may also return results of "MYH10"
+- prefix match (for genes): searching "MYH1" may also return results of "MYH10"
 - fuzzy match (for systems): results will contain all systems for which the names contain the queried string.
 
 ### Control panel <a name="control">
 
-The user can open the control panel from the hamburger button on the top left. It allows the user to change colors, change depths of circle packing rendering, and turn on/off the enrichment functionality.
+The control panel can be opened via the hamburger button on the top left. It allows the user to change colors, change depths of circle packing rendering, and turn on/off the enrichment functionality.
 
 ### Enrichment panel <a name="enrichment">
 
-When the enrichment function is turned on (in the control panel), double clicking a system will run gene set enrichment against a few major databases (GO, KEGG, etc.), and return a list of gene sets significantly enriching the genes in the system.
+When the enrichment function is turned on (in the control panel), double-clicking a system will run gene set enrichment against a few major databases (GO, KEGG, etc.), and return a list of gene sets significantly enriching the genes in the system.
 
 This function is powered by the [Enrichr](https://maayanlab.cloud/Enrichr/) API.
 
-## How to prepare your data for HiView
+## How to prepare your data for HiView <a name="prepare">
 
 The user can create a customized hierarchical model and upload it to HiView via the [DDOT](https://github.com/idekerlab/ddot) package. Please see the 
 [tutorial](https://github.com/fanzheng10/ddot/blob/master/examples/1.0.1_HiView_tutorial/hiview_tutorial.ipynb) we provide (which requires DDOT v1.0.1+ and HiView 2.6+)
 
-## References
+## References <a name="ref">
 
 If you use HiView in research we wish you cite either of the following papers:
 
