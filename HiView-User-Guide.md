@@ -4,12 +4,12 @@
 
 The HiView is an interactive web-based visualization tool of hierarchical models.
  
- Hierarchical models provide effective abstraction of data in many scientific fields. In systems biology, such models are based on grouping biological entities (e.g. genes, proteins, cells, species) into _systems_ at multiple scales. The main feature of hierarchical models is the nesting of systems, i.e. a small system can be seen as a subcomponent of one or more large systems.
+ Hierarchical models provide an effective abstraction of data in many scientific fields. In systems biology, such models are based on grouping biological entities (e.g. genes, proteins, cells, species) into _systems_ at multiple scales. The main feature of hierarchical models is the nesting of systems, i.e. a small system can be seen as a subcomponent of one or more large systems.
 
 ## Why using HiView
-Hierarchical models often contain pleiotropic systems, i.e. a system can be a child of multiple parent systems. As a result, models take a form of directed acyclc graphs (DAGs), making it challenging to clearly visualize models with tradtional formats like dendrograms. HiView allows the user to interactively zoom across many scales in the model, from an expansive view of the entire hierarchy to more focused views of particular systems; HiView also includes convenient searching functions, which makes it easier to locate any entity of interest in the model.  
+Hierarchical models often contain pleiotropic systems, i.e. a system can be a child of multiple parent systems. As a result, models take the form of directed acyclic graphs (DAGs), making it challenging to clearly visualize models with traditional formats like dendrograms. HiView allows the user to interactively zoom across many scales in the model, from an expansive view of the entire hierarchy to more focused views of particular systems; HiView also includes convenient searching functions, which makes it easier to locate any entity of interest in the model.  
 
-HiView is tightly integrated with the research and tools in network biology. In HiView, each system can be coupled with network data to show the interactions between members of the system. HiView also provides APIs to Cytoscape, NDEx, GeneCards and EnrichR, making it easy to query and expand the information of genes and systems of interest.  
+HiView is tightly integrated with the research and tools in network biology. In HiView, each system can be coupled with network data to show the interactions between members of the system. HiView also provides APIs to Cytoscape, NDEx, GeneCards, and Enrichr, making it easy to query and expand the information of genes and systems of interest.  
 
 ## How to use HiView
 
@@ -22,9 +22,9 @@ The HiView interface includes the following components:
 
 ### Model View
 
-Model view takes the majority of the interface. HiView uses a circle packing view from D3.js to represent the nested systems. In the viewport upon instantiating a session, the outer circle is the _root_ of the model (a system containing all subsystems and genes), and the inner circles represents all the 1st level subsystems. The name of each system is shown on each circle. 
+The model view takes the majority of the interface. HiView uses a circle packing view from D3.js to represent the nested systems. In the viewport upon instantiating a session, the outer circle is the _root_ of the model (a system containing all subsystems and genes), and the inner circles represent all the 1st level subsystems. The name of each system is shown in each circle. 
 
-> Note: here we use "genes" as a general term referring to all terminal entities (i.e. those do not have further substructures) in a model; since the design of HiView was mainly motivated by visualizing hierarchical models of genes, and there are functionalities developed specific for genes (such as APIs for NDEx-iQuery, GeneCards and EnrichR). Nonetheless, HiView do not require the terminal entities to be genes. 
+> Note: here we use "genes" as a general term referring to all terminal entities (i.e. those do not have further substructures) in a model; since the design of HiView was mainly motivated by visualizing hierarchical models of genes, and there are functionalities developed specifically for genes (such as APIs for NDEx-iQuery, GeneCards, and EnrichR). Nonetheless, HiView does not require the terminal entities to be genes. 
 
 The model can be browsed with intuitive mouse operations:  
 * Double-click on a circle: expand a system and display all the subsystems and genes in the next level. 
@@ -45,7 +45,7 @@ The model can be browsed with intuitive mouse operations:
 
 ## How to upload your data to HiView
 
-The user can create a customized hierarchical model and upload to HiView via the [DDOT](https://github.com/idekerlab/ddot) package. Please see the 
+The user can create a customized hierarchical model and upload it to HiView via the [DDOT](https://github.com/idekerlab/ddot) package. Please see the 
 [tutorial](https://github.com/fanzheng10/ddot/blob/master/examples/1.0.1_HiView_tutorial/hiview_tutorial.ipynb) we provide (which requires DDOT v1.0.1+ and HiView 2.6+)
 
 ## References
