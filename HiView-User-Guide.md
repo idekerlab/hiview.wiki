@@ -14,8 +14,8 @@ HiView is tightly integrated with the research and tools in network biology. In 
 ## How to use HiView
 
 The HiView interface includes the following components: 
-1. Model view 
-2. Network data View 
+1. [Model view]() 
+2. [Data View](#dataview) 
 3. Search panel
 4. Enrichment panel 
 5. Control panel
@@ -24,10 +24,10 @@ The HiView interface includes the following components:
 
 The model view takes the majority of the interface. HiView uses a circle packing view from D3.js to represent the nested systems. In the viewport upon instantiating a session, the outer circle is the _root_ of the model (a system containing all subsystems and genes), and the inner circles represent all the 1st level subsystems. The name of each system is shown in each circle. 
 
-> Note: here we use "genes" as a general term referring to all terminal entities (i.e. those do not have further substructures) in a model; since the design of HiView was mainly motivated by visualizing hierarchical models of genes, and there are functionalities developed specifically for genes (such as APIs for NDEx-iQuery, GeneCards, and EnrichR). Nonetheless, HiView does not require the terminal entities to be genes. 
+> Note: here we use "genes" as a general term referring to all terminal entities (i.e. those do not have further substructures) in a model; since the design of HiView was mainly motivated by visualizing hierarchical models of genes, and there are functionalities developed specifically for genes (such as APIs for NDEx-iQuery, GeneCards, and Enrichr). Nonetheless, HiView does not require the terminal entities to be genes. 
 
 The model can be browsed with intuitive mouse operations:  
-* Double-click on a circle: expand a system and display all the subsystems and genes in the next level. 
+* Double-click on a circle: expand a system and display all the subsystems and genes in the next level. Also, it will load a in the Data View
     - Double-click on a gene will display the information of the gene, such as aliases, gene IDs, and associated GO terms.
 * Hold and drag: move the viewport
 * Scroll the mouse: zoom in and out for the viewport
@@ -35,7 +35,9 @@ The model can be browsed with intuitive mouse operations:
 
 > Note: if a system/gene is a child of multiple parent systems, it will appear to be nested inside the circles of all its parent systems. 
 
-### Data view
+### Data view <a name="dataview">
+
+The data view is on the right side of the interface. The user can browse the interaction network supporting a 
 
 ### Search panel
 
