@@ -24,7 +24,7 @@ The HiView interface includes the following components:
 
 Model view takes the majority of the interface. HiView uses a circle packing view from D3.js to represent the nested systems. In the viewport upon instantiating a session, the outer circle is the _root_ of the model (a system containing all subsystems and genes), and the inner circles represents all the 1st level subsystems. The name of each system is shown on each circle. 
 
-> Note: here we use "genes" as a general term referring to all terminal entities (i.e. those do not have further substructures) in a model; since the design of HiView was mainly motivated by visualizing hierarchical models of genes, and there are functionalities developed specific for genes (such as ). Nonetheless, HiView do not require the terminal entities to be genes. 
+> Note: here we use "genes" as a general term referring to all terminal entities (i.e. those do not have further substructures) in a model; since the design of HiView was mainly motivated by visualizing hierarchical models of genes, and there are functionalities developed specific for genes (such as APIs for NDEx-iQuery, GeneCards and EnrichR). Nonetheless, HiView do not require the terminal entities to be genes. 
 
 The model can be browsed with intuitive mouse operations:  
 * Double-click on a circle: expand a system and display all the subsystems and genes in the next level. 
