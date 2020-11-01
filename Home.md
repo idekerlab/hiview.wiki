@@ -27,9 +27,6 @@ The HiView interface includes the following components:
 4. [Control panel](#control)
 5. [Enrich panel](#enrich)
 
-PUT A FIGURE HERE  
-LINK TO AN EXAMPLE SESSION  
-
 ### Model View <a name="modelview">
 
 In the model view, HiView uses a circle packing view from D3.js to represent the nested systems. In the viewport upon instantiating a session, the outer circle is the _root_ of the model (a system containing all subsystems and genes), and the inner circles represent all the 1st level subsystems. The name of each system is shown in each circle. 
