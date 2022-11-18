@@ -1,6 +1,6 @@
 # HiView 2.7 User Guide
 
-###  This is the documentation for HiView classic. [Click here for DDRAM documenation](https://github.com/idekerlab/hiview/tree/ddram-revise)
+##  This is the documentation for HiView classic. [Click here for DDRAM documenation](https://github.com/idekerlab/hiview/tree/ddram-revise)
 
 
 [Introduction](#intro)  
